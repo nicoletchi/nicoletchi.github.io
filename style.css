@@ -22,7 +22,7 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
 
 /* LAYOUT: sidebar on the left, text on the right */
 .page {
-  max-width: 960px;
+  max-width: 1160px;  /* was 960px */
   margin: 0 auto;
   padding: 72px 24px;
   display: grid;
@@ -37,7 +37,7 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
 .sidebar nav a { display: block; width: fit-content; padding: 5px 0; }
 
 /* MAIN TEXT */
-main { max-width: 620px; }
+main { max-width: 900px; }  /* was 620px */
 h2 { margin: 52px 0 14px; font-size: 23px; line-height: 1.25; font-weight: 600; }
 main > section:first-child h2 { margin-top: 2px; }
 h3 { margin: 26px 0 4px; font-size: 18px; font-weight: 600; }
